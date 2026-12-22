@@ -1,0 +1,2232 @@
+{
+ "generated_at": "2026-12-22T03:27:48-05:00",
+ "stamp": "20261222T032748",
+ "source": "Moving Mountains Community's own completed sales across eBay, Poshmark, Mercari, Whatnot, Vinted, Depop and Facebook. Aggregates only.",
+ "min_group": 5,
+ "totals": {
+  "count": 4305,
+  "median_price": 16.38,
+  "median_days": 51,
+  "days_count": 3415,
+  "first_sale": "2022-01-26",
+  "last_sale": "2026-12-21",
+  "categorized": 3547,
+  "excluded_cancelled": 80,
+  "excluded_no_price": 0
+ },
+ "departments": [
+  {
+   "name": "Clothing, Shoes & Accessories",
+   "count": 2237,
+   "median_price": 16.99,
+   "median_days": 64,
+   "days_count": 2147,
+   "p25_price": 13.49,
+   "p75_price": 21.75
+  },
+  {
+   "name": "Home & Garden",
+   "count": 296,
+   "median_price": 16.99,
+   "median_days": 44,
+   "days_count": 275,
+   "p25_price": 14.0,
+   "p75_price": 22.99
+  },
+  {
+   "name": "Collectibles",
+   "count": 290,
+   "median_price": 16.99,
+   "median_days": 36,
+   "days_count": 278,
+   "p25_price": 12.99,
+   "p75_price": 24.71
+  },
+  {
+   "name": "Toys & Hobbies",
+   "count": 171,
+   "median_price": 15.99,
+   "median_days": 30,
+   "days_count": 167,
+   "p25_price": 11.99,
+   "p75_price": 20.99
+  },
+  {
+   "name": "Books & Magazines",
+   "count": 91,
+   "median_price": 14.99,
+   "median_days": 63,
+   "days_count": 90,
+   "p25_price": 9.99,
+   "p75_price": 20.0
+  },
+  {
+   "name": "Dolls & Bears",
+   "count": 51,
+   "median_price": 20.0,
+   "median_days": 32,
+   "days_count": 47,
+   "p25_price": 15.29,
+   "p75_price": 32.07
+  },
+  {
+   "name": "Sporting Goods",
+   "count": 45,
+   "median_price": 20.0,
+   "median_days": 23,
+   "days_count": 41,
+   "p25_price": 15.0,
+   "p75_price": 25.99
+  },
+  {
+   "name": "Jewelry & Watches",
+   "count": 44,
+   "median_price": 14.02,
+   "median_days": 109,
+   "days_count": 44,
+   "p25_price": 9.35,
+   "p75_price": 19.25
+  },
+  {
+   "name": "Crafts",
+   "count": 40,
+   "median_price": 14.3,
+   "median_days": 20,
+   "days_count": 40,
+   "p25_price": 12.25,
+   "p75_price": 16.99
+  },
+  {
+   "name": "Cameras & Photo",
+   "count": 27,
+   "median_price": 27.14,
+   "median_days": 10,
+   "days_count": 20,
+   "p25_price": 14.47,
+   "p75_price": 36.25
+  },
+  {
+   "name": "Consumer Electronics",
+   "count": 27,
+   "median_price": 15.72,
+   "median_days": 16,
+   "days_count": 26,
+   "p25_price": 14.0,
+   "p75_price": 21.84
+  },
+  {
+   "name": "Movies & TV",
+   "count": 27,
+   "median_price": 13.0,
+   "median_days": 80,
+   "days_count": 27,
+   "p25_price": 10.0,
+   "p75_price": 15.99
+  },
+  {
+   "name": "Health & Beauty",
+   "count": 23,
+   "median_price": 10.0,
+   "median_days": 30,
+   "days_count": 21,
+   "p25_price": 8.87,
+   "p75_price": 15.0
+  },
+  {
+   "name": "Video Games & Consoles",
+   "count": 23,
+   "median_price": 18.0,
+   "median_days": 37,
+   "days_count": 21,
+   "p25_price": 12.79,
+   "p75_price": 24.32
+  },
+  {
+   "name": "Motors",
+   "count": 19,
+   "median_price": 15.99,
+   "median_days": 22,
+   "days_count": 17,
+   "p25_price": 12.34,
+   "p75_price": 25.52
+  },
+  {
+   "name": "Business & Industrial",
+   "count": 17,
+   "median_price": 19.99,
+   "median_days": 18,
+   "days_count": 14,
+   "p25_price": 15.99,
+   "p75_price": 27.99
+  },
+  {
+   "name": "Music",
+   "count": 17,
+   "median_price": 12.99,
+   "median_days": 38,
+   "days_count": 17,
+   "p25_price": 11.19,
+   "p75_price": 16.99
+  },
+  {
+   "name": "Computers/Tablets & Networking",
+   "count": 16,
+   "median_price": 21.99,
+   "median_days": 35,
+   "days_count": 15,
+   "p25_price": 15.14,
+   "p75_price": 40.5
+  },
+  {
+   "name": "Baby",
+   "count": 14,
+   "median_price": 17.49,
+   "median_days": 72,
+   "days_count": 14,
+   "p25_price": 14.4,
+   "p75_price": 20.3
+  },
+  {
+   "name": "Sports Mem, Cards & Fan Shop",
+   "count": 12,
+   "median_price": 21.77,
+   "median_days": 50,
+   "days_count": 12,
+   "p25_price": 14.5,
+   "p75_price": 28.49
+  },
+  {
+   "name": "Musical Instruments & Gear",
+   "count": 9,
+   "median_price": 15.0,
+   "median_days": 15,
+   "days_count": 8
+  },
+  {
+   "name": "Pet Supplies",
+   "count": 7,
+   "median_price": 14.99,
+   "median_days": 46,
+   "days_count": 7
+  },
+  {
+   "name": "Cell Phones & Accessories",
+   "count": 6,
+   "median_price": 8.57,
+   "median_days": 51,
+   "days_count": 6
+  },
+  {
+   "name": "Pottery & Glass",
+   "count": 5,
+   "median_price": 15.0,
+   "median_days": null,
+   "days_count": 3
+  }
+ ],
+ "categories": [
+  {
+   "name": "Men's Clothing › Shirts",
+   "count": 282,
+   "median_price": 15.88,
+   "median_days": 94,
+   "days_count": 270,
+   "p25_price": 12.0,
+   "p75_price": 19.99
+  },
+  {
+   "name": "Women's Clothing › Tops",
+   "count": 254,
+   "median_price": 15.0,
+   "median_days": 67,
+   "days_count": 251,
+   "p25_price": 11.99,
+   "p75_price": 17.99
+  },
+  {
+   "name": "Women's Clothing › Jeans",
+   "count": 186,
+   "median_price": 17.84,
+   "median_days": 74,
+   "days_count": 180,
+   "p25_price": 15.0,
+   "p75_price": 19.99
+  },
+  {
+   "name": "Women's Clothing › Pants",
+   "count": 136,
+   "median_price": 17.0,
+   "median_days": 86,
+   "days_count": 134,
+   "p25_price": 14.07,
+   "p75_price": 20.0
+  },
+  {
+   "name": "Women's Clothing › Skirts",
+   "count": 121,
+   "median_price": 16.99,
+   "median_days": 85,
+   "days_count": 119,
+   "p25_price": 13.99,
+   "p75_price": 19.99
+  },
+  {
+   "name": "Women's Clothing › Coats, Jackets & Vests",
+   "count": 102,
+   "median_price": 20.0,
+   "median_days": 73,
+   "days_count": 99,
+   "p25_price": 15.25,
+   "p75_price": 27.74
+  },
+  {
+   "name": "Men's Clothing › Pants",
+   "count": 80,
+   "median_price": 20.24,
+   "median_days": 72,
+   "days_count": 65,
+   "p25_price": 15.0,
+   "p75_price": 26.99
+  },
+  {
+   "name": "Kitchen, Dining & Bar › Dinnerware & Serveware",
+   "count": 74,
+   "median_price": 16.99,
+   "median_days": 93,
+   "days_count": 69,
+   "p25_price": 15.0,
+   "p75_price": 21.9
+  },
+  {
+   "name": "Men's Clothing › Jeans",
+   "count": 72,
+   "median_price": 19.69,
+   "median_days": 48,
+   "days_count": 68,
+   "p25_price": 15.72,
+   "p75_price": 23.99
+  },
+  {
+   "name": "Women's Clothing › Sweaters",
+   "count": 71,
+   "median_price": 18.0,
+   "median_days": 52,
+   "days_count": 67,
+   "p25_price": 13.49,
+   "p75_price": 21.11
+  },
+  {
+   "name": "Men's Accessories › Hats",
+   "count": 57,
+   "median_price": 14.53,
+   "median_days": 97,
+   "days_count": 55,
+   "p25_price": 11.99,
+   "p75_price": 19.19
+  },
+  {
+   "name": "Women's Clothing › Dresses",
+   "count": 56,
+   "median_price": 16.99,
+   "median_days": 49,
+   "days_count": 55,
+   "p25_price": 14.46,
+   "p75_price": 24.29
+  },
+  {
+   "name": "Books",
+   "count": 55,
+   "median_price": 15.0,
+   "median_days": 63,
+   "days_count": 54,
+   "p25_price": 10.0,
+   "p75_price": 20.0
+  },
+  {
+   "name": "Women's Clothing › Shorts",
+   "count": 53,
+   "median_price": 14.44,
+   "median_days": 46,
+   "days_count": 52,
+   "p25_price": 12.0,
+   "p75_price": 17.84
+  },
+  {
+   "name": "Women's Bags & Handbags",
+   "count": 38,
+   "median_price": 22.7,
+   "median_days": 39,
+   "days_count": 35,
+   "p25_price": 14.32,
+   "p75_price": 34.5
+  },
+  {
+   "name": "Dolls, Clothing & Accessories › Dolls & Doll Playsets",
+   "count": 36,
+   "median_price": 20.0,
+   "median_days": 32,
+   "days_count": 33,
+   "p25_price": 17.0,
+   "p75_price": 31.61
+  },
+  {
+   "name": "Women's Clothing › Suits & Suit Separates",
+   "count": 35,
+   "median_price": 23.19,
+   "median_days": 80,
+   "days_count": 35,
+   "p25_price": 19.34,
+   "p75_price": 29.74
+  },
+  {
+   "name": "Women's Shoes › Boots",
+   "count": 34,
+   "median_price": 22.74,
+   "median_days": 90,
+   "days_count": 33,
+   "p25_price": 17.95,
+   "p75_price": 26.74
+  },
+  {
+   "name": "Action Figures & Accessories › Action Figures",
+   "count": 33,
+   "median_price": 18.95,
+   "median_days": 21,
+   "days_count": 31,
+   "p25_price": 13.99,
+   "p75_price": 23.79
+  },
+  {
+   "name": "Men's Clothing › Shorts",
+   "count": 32,
+   "median_price": 14.2,
+   "median_days": 33,
+   "days_count": 31,
+   "p25_price": 11.88,
+   "p75_price": 16.99
+  },
+  {
+   "name": "Men's Clothing › Sweaters",
+   "count": 31,
+   "median_price": 20.0,
+   "median_days": 136,
+   "days_count": 30,
+   "p25_price": 15.09,
+   "p75_price": 24.5
+  },
+  {
+   "name": "Men's Clothing › Coats, Jackets & Vests",
+   "count": 29,
+   "median_price": 28.0,
+   "median_days": 32,
+   "days_count": 27,
+   "p25_price": 19.56,
+   "p75_price": 32.99
+  },
+  {
+   "name": "Kids › Girls' Clothing (Sizes 4 & Up)",
+   "count": 27,
+   "median_price": 15.99,
+   "median_days": 68,
+   "days_count": 26,
+   "p25_price": 12.49,
+   "p75_price": 19.99
+  },
+  {
+   "name": "Women's Shoes › Athletic Shoes",
+   "count": 27,
+   "median_price": 26.0,
+   "median_days": 54,
+   "days_count": 25,
+   "p25_price": 19.77,
+   "p75_price": 33.99
+  },
+  {
+   "name": "Kids › Boys' Clothing (Sizes 4 & Up)",
+   "count": 26,
+   "median_price": 15.64,
+   "median_days": 100,
+   "days_count": 23,
+   "p25_price": 12.0,
+   "p75_price": 18.92
+  },
+  {
+   "name": "Women's Clothing › Intimates & Sleep",
+   "count": 26,
+   "median_price": 15.47,
+   "median_days": 110,
+   "days_count": 26,
+   "p25_price": 14.0,
+   "p75_price": 19.88
+  },
+  {
+   "name": "Men's Clothing › Suits & Suit Separates",
+   "count": 25,
+   "median_price": 26.55,
+   "median_days": 68,
+   "days_count": 24,
+   "p25_price": 22.0,
+   "p75_price": 32.99
+  },
+  {
+   "name": "Women's Clothing › Activewear",
+   "count": 25,
+   "median_price": 13.99,
+   "median_days": 37,
+   "days_count": 24,
+   "p25_price": 12.0,
+   "p75_price": 15.99
+  },
+  {
+   "name": "Women's Clothing › Activewear Tops",
+   "count": 25,
+   "median_price": 14.25,
+   "median_days": 130,
+   "days_count": 23,
+   "p25_price": 10.0,
+   "p75_price": 16.99
+  },
+  {
+   "name": "Women's Shoes › Comfort Shoes",
+   "count": 24,
+   "median_price": 20.0,
+   "median_days": 76,
+   "days_count": 24,
+   "p25_price": 17.12,
+   "p75_price": 24.73
+  },
+  {
+   "name": "Stuffed Animals › Other Stuffed Animals",
+   "count": 23,
+   "median_price": 14.0,
+   "median_days": 33,
+   "days_count": 23,
+   "p25_price": 11.25,
+   "p75_price": 23.56
+  },
+  {
+   "name": "DVDs & Blu-ray Discs",
+   "count": 22,
+   "median_price": 13.0,
+   "median_days": 52,
+   "days_count": 22,
+   "p25_price": 9.99,
+   "p75_price": 15.99
+  },
+  {
+   "name": "Men's Clothing › Activewear",
+   "count": 22,
+   "median_price": 20.84,
+   "median_days": 78,
+   "days_count": 21,
+   "p25_price": 16.99,
+   "p75_price": 24.75
+  },
+  {
+   "name": "Pinbacks, Bobbles, Lunchboxes › Bobbleheads, Nodders",
+   "count": 22,
+   "median_price": 31.0,
+   "median_days": 28,
+   "days_count": 21,
+   "p25_price": 19.25,
+   "p75_price": 81.25
+  },
+  {
+   "name": "Disneyana › Contemporary (1968-Now)",
+   "count": 20,
+   "median_price": 16.99,
+   "median_days": 59,
+   "days_count": 17,
+   "p25_price": 11.5,
+   "p75_price": 21.68
+  },
+  {
+   "name": "Kitchen & Home › Dinnerware & Serveware",
+   "count": 19,
+   "median_price": 17.42,
+   "median_days": 37,
+   "days_count": 18,
+   "p25_price": 14.96,
+   "p75_price": 20.77
+  },
+  {
+   "name": "Decorative Collectibles › Sculptures & Figurines",
+   "count": 18,
+   "median_price": 17.99,
+   "median_days": 175,
+   "days_count": 18,
+   "p25_price": 11.38,
+   "p75_price": 22.49
+  },
+  {
+   "name": "Film Photography › Slide & Movie Projection",
+   "count": 18,
+   "median_price": 19.88,
+   "median_days": 39,
+   "days_count": 11,
+   "p25_price": 14.14,
+   "p75_price": 31.15
+  },
+  {
+   "name": "Women's Clothing › Swimwear",
+   "count": 18,
+   "median_price": 10.25,
+   "median_days": 27,
+   "days_count": 12,
+   "p25_price": 8.92,
+   "p75_price": 15.0
+  },
+  {
+   "name": "Video Games",
+   "count": 17,
+   "median_price": 17.0,
+   "median_days": 37,
+   "days_count": 15,
+   "p25_price": 10.99,
+   "p75_price": 20.0
+  },
+  {
+   "name": "Diecast & Toy Vehicles › Cars, Trucks & Vans",
+   "count": 16,
+   "median_price": 15.98,
+   "median_days": 64,
+   "days_count": 16,
+   "p25_price": 11.99,
+   "p75_price": 20.19
+  },
+  {
+   "name": "Kitchen, Dining & Bar › Glassware & Drinkware",
+   "count": 16,
+   "median_price": 18.44,
+   "median_days": 73,
+   "days_count": 15,
+   "p25_price": 14.65,
+   "p75_price": 24.09
+  },
+  {
+   "name": "Sewing & Fabric › Fabric",
+   "count": 15,
+   "median_price": 13.99,
+   "median_days": 20,
+   "days_count": 15,
+   "p25_price": 12.41,
+   "p75_price": 14.89
+  },
+  {
+   "name": "Wholesale Lots › Model Railroads & Trains",
+   "count": 15,
+   "median_price": 11.75,
+   "median_days": 24,
+   "days_count": 14,
+   "p25_price": 9.3,
+   "p75_price": 16.74
+  },
+  {
+   "name": "Women's Accessories › Wallets",
+   "count": 15,
+   "median_price": 20.0,
+   "median_days": 24,
+   "days_count": 15,
+   "p25_price": 15.5,
+   "p75_price": 36.74
+  },
+  {
+   "name": "Women's Shoes › Heels",
+   "count": 15,
+   "median_price": 22.09,
+   "median_days": 34,
+   "days_count": 15,
+   "p25_price": 17.99,
+   "p75_price": 26.0
+  },
+  {
+   "name": "Antiquarian & Collectible",
+   "count": 14,
+   "median_price": 11.99,
+   "median_days": 152,
+   "days_count": 14,
+   "p25_price": 8.49,
+   "p75_price": 24.25
+  },
+  {
+   "name": "Men's Shoes › Athletic Shoes",
+   "count": 14,
+   "median_price": 40.0,
+   "median_days": 12,
+   "days_count": 14,
+   "p25_price": 31.05,
+   "p75_price": 45.0
+  },
+  {
+   "name": "Women's Clothing › Leggings",
+   "count": 14,
+   "median_price": 13.34,
+   "median_days": 264,
+   "days_count": 13,
+   "p25_price": 8.23,
+   "p75_price": 15.74
+  },
+  {
+   "name": "Vintage & Antique Toys › Other Vintage & Antique Toys",
+   "count": 13,
+   "median_price": 13.75,
+   "median_days": 19,
+   "days_count": 13,
+   "p25_price": 9.0,
+   "p75_price": 17.49
+  },
+  {
+   "name": "Holiday & Seasonal Décor › Ornaments",
+   "count": 12,
+   "median_price": 18.99,
+   "median_days": 68,
+   "days_count": 10,
+   "p25_price": 16.74,
+   "p75_price": 19.99
+  },
+  {
+   "name": "Team Sports › Baseball & Softball",
+   "count": 11,
+   "median_price": 20.0,
+   "median_days": 23,
+   "days_count": 9,
+   "p25_price": 19.77,
+   "p75_price": 25.49
+  },
+  {
+   "name": "Women's Clothing › Activewear Pants",
+   "count": 11,
+   "median_price": 11.4,
+   "median_days": 57,
+   "days_count": 11,
+   "p25_price": 7.0,
+   "p75_price": 13.39
+  },
+  {
+   "name": "Women's Shoes › Flats",
+   "count": 11,
+   "median_price": 20.0,
+   "median_days": 40,
+   "days_count": 11,
+   "p25_price": 18.99,
+   "p75_price": 23.99
+  },
+  {
+   "name": "Kitchen, Dining & Bar › Kitchen Storage & Organization",
+   "count": 10,
+   "median_price": 15.0,
+   "median_days": 37,
+   "days_count": 10,
+   "p25_price": 14.32,
+   "p75_price": 15.22
+  },
+  {
+   "name": "Women's Accessories › Belts",
+   "count": 10,
+   "median_price": 12.25,
+   "median_days": 56,
+   "days_count": 10,
+   "p25_price": 8.5,
+   "p75_price": 16.74
+  },
+  {
+   "name": "Women's Shoes › Sandals",
+   "count": 10,
+   "median_price": 16.15,
+   "median_days": 15,
+   "days_count": 10,
+   "p25_price": 14.0,
+   "p75_price": 19.49
+  },
+  {
+   "name": "Beanbag Plush › Ty",
+   "count": 9,
+   "median_price": 19.76,
+   "median_days": 15,
+   "days_count": 9
+  },
+  {
+   "name": "Dolls, Clothing & Accessories › Doll Clothes & Accessories",
+   "count": 9,
+   "median_price": 28.0,
+   "median_days": 41,
+   "days_count": 8
+  },
+  {
+   "name": "Holiday & Seasonal › Ornaments",
+   "count": 9,
+   "median_price": 17.0,
+   "median_days": 57,
+   "days_count": 7
+  },
+  {
+   "name": "Kitchen, Dining & Bar › Kitchen Tools & Gadgets",
+   "count": 9,
+   "median_price": 17.0,
+   "median_days": 14,
+   "days_count": 8
+  },
+  {
+   "name": "Non-Sport Trading Cards › Trading Card Singles",
+   "count": 9,
+   "median_price": 17.49,
+   "median_days": 26,
+   "days_count": 8
+  },
+  {
+   "name": "Parts & Accessories › Car & Truck Parts & Accessories",
+   "count": 9,
+   "median_price": 12.44,
+   "median_days": 86,
+   "days_count": 9
+  },
+  {
+   "name": "Cassettes",
+   "count": 8,
+   "median_price": 12.49,
+   "median_days": 86,
+   "days_count": 8
+  },
+  {
+   "name": "Fashion Jewelry › Earrings",
+   "count": 8,
+   "median_price": 9.45,
+   "median_days": 96,
+   "days_count": 8
+  },
+  {
+   "name": "Fashion Jewelry › Necklaces & Pendants",
+   "count": 8,
+   "median_price": 6.0,
+   "median_days": 56,
+   "days_count": 8
+  },
+  {
+   "name": "Kids › Girls",
+   "count": 8,
+   "median_price": 11.61,
+   "median_days": 43,
+   "days_count": 8
+  },
+  {
+   "name": "Kitchen, Dining & Bar › Cookware",
+   "count": 8,
+   "median_price": 34.12,
+   "median_days": 18,
+   "days_count": 8
+  },
+  {
+   "name": "Magazines",
+   "count": 8,
+   "median_price": 13.28,
+   "median_days": 58,
+   "days_count": 8
+  },
+  {
+   "name": "Men's Shoes › Boots",
+   "count": 8,
+   "median_price": 41.05,
+   "median_days": 13,
+   "days_count": 7
+  },
+  {
+   "name": "Trading Cards › Sci-Fi Cards",
+   "count": 8,
+   "median_price": 10.0,
+   "median_days": 44,
+   "days_count": 8
+  },
+  {
+   "name": "Vintage & Antique Jewelry › Earrings",
+   "count": 8,
+   "median_price": 14.14,
+   "median_days": 412,
+   "days_count": 8
+  },
+  {
+   "name": "Women's Accessories › Scarves & Wraps",
+   "count": 8,
+   "median_price": 16.08,
+   "median_days": 127,
+   "days_count": 8
+  },
+  {
+   "name": "Women's Clothing › Activewear Skirts & Skorts",
+   "count": 8,
+   "median_price": 15.93,
+   "median_days": 150,
+   "days_count": 8
+  },
+  {
+   "name": "Yard, Garden & Outdoor Living › Décor",
+   "count": 8,
+   "median_price": 22.5,
+   "median_days": 63,
+   "days_count": 8
+  },
+  {
+   "name": "Kitchen, Dining & Bar › Small Kitchen Appliances",
+   "count": 7,
+   "median_price": 19.14,
+   "median_days": 81,
+   "days_count": 7
+  },
+  {
+   "name": "Men's Clothing › Activewear Tops",
+   "count": 7,
+   "median_price": 13.0,
+   "median_days": 41,
+   "days_count": 7
+  },
+  {
+   "name": "TV, Video & Home Audio › TV, Video & Audio Accessories",
+   "count": 7,
+   "median_price": 14.87,
+   "median_days": 37,
+   "days_count": 7
+  },
+  {
+   "name": "Women's Accessories › Hats",
+   "count": 7,
+   "median_price": 16.0,
+   "median_days": 35,
+   "days_count": 7
+  },
+  {
+   "name": "Collectible Figures & Supplies › Collectible Figures & Bobbleheads",
+   "count": 6,
+   "median_price": 20.99,
+   "median_days": 16,
+   "days_count": 6
+  },
+  {
+   "name": "Electronic, Battery & Wind-Up › Electronic & Interactive",
+   "count": 6,
+   "median_price": 23.99,
+   "median_days": 43,
+   "days_count": 6
+  },
+  {
+   "name": "Fantasy, Mythical & Magic › Harry Potter",
+   "count": 6,
+   "median_price": 14.25,
+   "median_days": 68,
+   "days_count": 6
+  },
+  {
+   "name": "Games › Board & Traditional Games",
+   "count": 6,
+   "median_price": 21.99,
+   "median_days": 23,
+   "days_count": 6
+  },
+  {
+   "name": "Golf Accessories › Club Head Covers",
+   "count": 6,
+   "median_price": 15.14,
+   "median_days": 67,
+   "days_count": 6
+  },
+  {
+   "name": "Kitchen & Home › Kitchen Tools & Gadgets",
+   "count": 6,
+   "median_price": 13.63,
+   "median_days": 30,
+   "days_count": 6
+  },
+  {
+   "name": "Men's Shoes › Casual Shoes",
+   "count": 6,
+   "median_price": 19.9,
+   "median_days": 20,
+   "days_count": 6
+  },
+  {
+   "name": "Souvenirs & Travel Memorabilia › United States",
+   "count": 6,
+   "median_price": 13.34,
+   "median_days": 185,
+   "days_count": 5
+  },
+  {
+   "name": "Specialty › Uniforms & Work Clothing",
+   "count": 6,
+   "median_price": 14.38,
+   "median_days": 87,
+   "days_count": 5
+  },
+  {
+   "name": "Specialty › Vintage Accessories",
+   "count": 6,
+   "median_price": 23.43,
+   "median_days": 22,
+   "days_count": 5
+  },
+  {
+   "name": "Advertising › Merchandise & Memorabilia",
+   "count": 5,
+   "median_price": 14.52,
+   "median_days": 57,
+   "days_count": 5
+  },
+  {
+   "name": "Advertising › Restaurants & Fast Food",
+   "count": 5,
+   "median_price": 16.0,
+   "median_days": 242,
+   "days_count": 5
+  },
+  {
+   "name": "Baby & Toddler Clothing › Tops & T-Shirts",
+   "count": 5,
+   "median_price": 8.1,
+   "median_days": 26,
+   "days_count": 5
+  },
+  {
+   "name": "Breweriana, Beer › Drinkware, Steins",
+   "count": 5,
+   "median_price": 18.25,
+   "median_days": 34,
+   "days_count": 5
+  },
+  {
+   "name": "CDs",
+   "count": 5,
+   "median_price": 9.99,
+   "median_days": 219,
+   "days_count": 5
+  },
+  {
+   "name": "Dolls, Clothing & Accessories › Doll Making & Repair",
+   "count": 5,
+   "median_price": 12.99,
+   "median_days": 11,
+   "days_count": 5
+  },
+  {
+   "name": "Holiday & Seasonal › Other Holiday Collectibles",
+   "count": 5,
+   "median_price": 18.25,
+   "median_days": 20,
+   "days_count": 5
+  },
+  {
+   "name": "Kitchen, Dining & Bar › Bakeware",
+   "count": 5,
+   "median_price": 16.19,
+   "median_days": 14,
+   "days_count": 5
+  },
+  {
+   "name": "Men's Shoes › Dress Shoes",
+   "count": 5,
+   "median_price": 29.49,
+   "median_days": 35,
+   "days_count": 5
+  },
+  {
+   "name": "Vintage & Antique Jewelry › Brooches & Pins",
+   "count": 5,
+   "median_price": 19.99,
+   "median_days": 228,
+   "days_count": 5
+  },
+  {
+   "name": "Women's Shoes › Slippers",
+   "count": 5,
+   "median_price": 10.0,
+   "median_days": 391,
+   "days_count": 5
+  },
+  {
+   "name": "Yard, Garden & Outdoor Living › Lawn Mowers, Parts & Accessories",
+   "count": 5,
+   "median_price": 13.99,
+   "median_days": null,
+   "days_count": 4
+  }
+ ],
+ "brands": [
+  {
+   "name": "Old Navy",
+   "count": 61,
+   "median_price": 15.0,
+   "median_days": 36,
+   "days_count": 58,
+   "p25_price": 13.0,
+   "p75_price": 18.69
+  },
+  {
+   "name": "Alfred Dunner",
+   "count": 51,
+   "median_price": 17.0,
+   "median_days": 179,
+   "days_count": 51,
+   "p25_price": 14.99,
+   "p75_price": 19.49
+  },
+  {
+   "name": "Disney",
+   "count": 40,
+   "median_price": 16.99,
+   "median_days": 33,
+   "days_count": 34,
+   "p25_price": 13.44,
+   "p75_price": 25.25
+  },
+  {
+   "name": "Maurices",
+   "count": 37,
+   "median_price": 13.99,
+   "median_days": 50,
+   "days_count": 37,
+   "p25_price": 12.0,
+   "p75_price": 17.0
+  },
+  {
+   "name": "American Eagle Outfitters",
+   "count": 35,
+   "median_price": 16.99,
+   "median_days": 28,
+   "days_count": 34,
+   "p25_price": 13.0,
+   "p75_price": 20.27
+  },
+  {
+   "name": "Funko",
+   "count": 32,
+   "median_price": 22.49,
+   "median_days": 22,
+   "days_count": 31,
+   "p25_price": 17.55,
+   "p75_price": 35.99
+  },
+  {
+   "name": "Gloria Vanderbilt",
+   "count": 30,
+   "median_price": 16.89,
+   "median_days": 92,
+   "days_count": 29,
+   "p25_price": 14.9,
+   "p75_price": 19.41
+  },
+  {
+   "name": "St. John's Bay",
+   "count": 30,
+   "median_price": 17.2,
+   "median_days": 123,
+   "days_count": 30,
+   "p25_price": 14.2,
+   "p75_price": 19.07
+  },
+  {
+   "name": "Nike",
+   "count": 29,
+   "median_price": 19.0,
+   "median_days": 83,
+   "days_count": 29,
+   "p25_price": 14.0,
+   "p75_price": 24.29
+  },
+  {
+   "name": "No Boundaries",
+   "count": 27,
+   "median_price": 11.0,
+   "median_days": 34,
+   "days_count": 22,
+   "p25_price": 8.96,
+   "p75_price": 13.49
+  },
+  {
+   "name": "Levi's",
+   "count": 26,
+   "median_price": 19.99,
+   "median_days": 42,
+   "days_count": 25,
+   "p25_price": 15.0,
+   "p75_price": 23.52
+  },
+  {
+   "name": "Tommy Hilfiger",
+   "count": 25,
+   "median_price": 17.6,
+   "median_days": 84,
+   "days_count": 24,
+   "p25_price": 15.0,
+   "p75_price": 21.99
+  },
+  {
+   "name": "Torrid",
+   "count": 25,
+   "median_price": 19.45,
+   "median_days": 18,
+   "days_count": 24,
+   "p25_price": 12.75,
+   "p75_price": 20.49
+  },
+  {
+   "name": "Wrangler",
+   "count": 25,
+   "median_price": 18.66,
+   "median_days": 58,
+   "days_count": 25,
+   "p25_price": 15.9,
+   "p75_price": 26.97
+  },
+  {
+   "name": "Lee",
+   "count": 24,
+   "median_price": 18.99,
+   "median_days": 81,
+   "days_count": 24,
+   "p25_price": 16.38,
+   "p75_price": 21.68
+  },
+  {
+   "name": "Hallmark",
+   "count": 23,
+   "median_price": 16.99,
+   "median_days": 39,
+   "days_count": 21,
+   "p25_price": 16.07,
+   "p75_price": 19.99
+  },
+  {
+   "name": "L.L. Bean",
+   "count": 22,
+   "median_price": 17.25,
+   "median_days": 160,
+   "days_count": 21,
+   "p25_price": 13.87,
+   "p75_price": 22.0
+  },
+  {
+   "name": "Time And Tru",
+   "count": 20,
+   "median_price": 13.84,
+   "median_days": 48,
+   "days_count": 20,
+   "p25_price": 11.96,
+   "p75_price": 16.0
+  },
+  {
+   "name": "Mattel",
+   "count": 19,
+   "median_price": 20.0,
+   "median_days": 27,
+   "days_count": 19,
+   "p25_price": 10.25,
+   "p75_price": 30.57
+  },
+  {
+   "name": "Christopher & Banks",
+   "count": 18,
+   "median_price": 16.12,
+   "median_days": 196,
+   "days_count": 17,
+   "p25_price": 13.12,
+   "p75_price": 20.37
+  },
+  {
+   "name": "Coach",
+   "count": 18,
+   "median_price": 42.5,
+   "median_days": 11,
+   "days_count": 18,
+   "p25_price": 31.99,
+   "p75_price": 60.0
+  },
+  {
+   "name": "Lands' End",
+   "count": 18,
+   "median_price": 16.59,
+   "median_days": 42,
+   "days_count": 18,
+   "p25_price": 14.12,
+   "p75_price": 22.88
+  },
+  {
+   "name": "Matchbox",
+   "count": 18,
+   "median_price": 14.84,
+   "median_days": 27,
+   "days_count": 18,
+   "p25_price": 10.25,
+   "p75_price": 17.0
+  },
+  {
+   "name": "Talbots",
+   "count": 18,
+   "median_price": 19.99,
+   "median_days": 66,
+   "days_count": 18,
+   "p25_price": 18.17,
+   "p75_price": 26.25
+  },
+  {
+   "name": "Croft & Barrow",
+   "count": 17,
+   "median_price": 17.0,
+   "median_days": 68,
+   "days_count": 16,
+   "p25_price": 12.74,
+   "p75_price": 18.74
+  },
+  {
+   "name": "Eddie Bauer",
+   "count": 17,
+   "median_price": 16.49,
+   "median_days": 75,
+   "days_count": 17,
+   "p25_price": 15.0,
+   "p75_price": 20.0
+  },
+  {
+   "name": "Gap",
+   "count": 16,
+   "median_price": 19.12,
+   "median_days": 93,
+   "days_count": 16,
+   "p25_price": 16.27,
+   "p75_price": 22.23
+  },
+  {
+   "name": "Liz Claiborne",
+   "count": 16,
+   "median_price": 16.91,
+   "median_days": 180,
+   "days_count": 16,
+   "p25_price": 14.37,
+   "p75_price": 23.19
+  },
+  {
+   "name": "Nautica",
+   "count": 16,
+   "median_price": 21.16,
+   "median_days": 34,
+   "days_count": 16,
+   "p25_price": 18.07,
+   "p75_price": 24.99
+  },
+  {
+   "name": "Sag Harbor",
+   "count": 16,
+   "median_price": 17.84,
+   "median_days": 100,
+   "days_count": 16,
+   "p25_price": 14.75,
+   "p75_price": 19.19
+  },
+  {
+   "name": "Vera Bradley",
+   "count": 16,
+   "median_price": 16.99,
+   "median_days": 28,
+   "days_count": 15,
+   "p25_price": 12.93,
+   "p75_price": 28.5
+  },
+  {
+   "name": "adidas",
+   "count": 16,
+   "median_price": 16.49,
+   "median_days": 40,
+   "days_count": 16,
+   "p25_price": 10.0,
+   "p75_price": 19.02
+  },
+  {
+   "name": "Banana Republic",
+   "count": 15,
+   "median_price": 19.0,
+   "median_days": 115,
+   "days_count": 15,
+   "p25_price": 16.99,
+   "p75_price": 22.74
+  },
+  {
+   "name": "Dickies",
+   "count": 15,
+   "median_price": 16.99,
+   "median_days": 24,
+   "days_count": 9,
+   "p25_price": 15.0,
+   "p75_price": 21.2
+  },
+  {
+   "name": "LuLaRoe",
+   "count": 14,
+   "median_price": 12.74,
+   "median_days": 54,
+   "days_count": 14,
+   "p25_price": 10.5,
+   "p75_price": 14.18
+  },
+  {
+   "name": "Columbia",
+   "count": 13,
+   "median_price": 16.49,
+   "median_days": 37,
+   "days_count": 13,
+   "p25_price": 15.0,
+   "p75_price": 18.99
+  },
+  {
+   "name": "Lauren Ralph Lauren",
+   "count": 13,
+   "median_price": 22.13,
+   "median_days": 46,
+   "days_count": 12,
+   "p25_price": 18.0,
+   "p75_price": 30.4
+  },
+  {
+   "name": "SKECHERS",
+   "count": 13,
+   "median_price": 22.0,
+   "median_days": 18,
+   "days_count": 13,
+   "p25_price": 19.54,
+   "p75_price": 28.0
+  },
+  {
+   "name": "CJ Banks",
+   "count": 12,
+   "median_price": 17.5,
+   "median_days": 90,
+   "days_count": 12,
+   "p25_price": 14.77,
+   "p75_price": 20.66
+  },
+  {
+   "name": "Tupperware",
+   "count": 12,
+   "median_price": 15.0,
+   "median_days": 30,
+   "days_count": 12,
+   "p25_price": 13.1,
+   "p75_price": 17.62
+  },
+  {
+   "name": "Abercrombie & Fitch",
+   "count": 11,
+   "median_price": 19.67,
+   "median_days": 46,
+   "days_count": 11,
+   "p25_price": 14.64,
+   "p75_price": 21.24
+  },
+  {
+   "name": "American Girl",
+   "count": 11,
+   "median_price": 28.0,
+   "median_days": 32,
+   "days_count": 9,
+   "p25_price": 18.49,
+   "p75_price": 41.99
+  },
+  {
+   "name": "Athletic Works",
+   "count": 11,
+   "median_price": 12.82,
+   "median_days": 53,
+   "days_count": 11,
+   "p25_price": 11.25,
+   "p75_price": 16.14
+  },
+  {
+   "name": "Basic Editions",
+   "count": 11,
+   "median_price": 13.6,
+   "median_days": 76,
+   "days_count": 11,
+   "p25_price": 10.5,
+   "p75_price": 16.43
+  },
+  {
+   "name": "Handmade",
+   "count": 11,
+   "median_price": 33.57,
+   "median_days": 50,
+   "days_count": 9,
+   "p25_price": 27.49,
+   "p75_price": 41.25
+  },
+  {
+   "name": "White Stag",
+   "count": 11,
+   "median_price": 16.55,
+   "median_days": 152,
+   "days_count": 10,
+   "p25_price": 15.14,
+   "p75_price": 17.54
+  },
+  {
+   "name": "Coldwater Creek",
+   "count": 10,
+   "median_price": 16.5,
+   "median_days": 18,
+   "days_count": 10,
+   "p25_price": 12.49,
+   "p75_price": 21.12
+  },
+  {
+   "name": "Faded Glory",
+   "count": 10,
+   "median_price": 15.8,
+   "median_days": 124,
+   "days_count": 10,
+   "p25_price": 13.15,
+   "p75_price": 19.62
+  },
+  {
+   "name": "Flying Cross",
+   "count": 10,
+   "median_price": 31.44,
+   "median_days": null,
+   "days_count": 3,
+   "p25_price": 24.0,
+   "p75_price": 31.44
+  },
+  {
+   "name": "Gildan",
+   "count": 10,
+   "median_price": 15.0,
+   "median_days": 26,
+   "days_count": 10,
+   "p25_price": 13.99,
+   "p75_price": 19.09
+  },
+  {
+   "name": "PYREX",
+   "count": 10,
+   "median_price": 17.41,
+   "median_days": 14,
+   "days_count": 9,
+   "p25_price": 13.99,
+   "p75_price": 18.74
+  },
+  {
+   "name": "Peanuts",
+   "count": 10,
+   "median_price": 12.9,
+   "median_days": null,
+   "days_count": 4,
+   "p25_price": 11.05,
+   "p75_price": 15.24
+  },
+  {
+   "name": "Under armour",
+   "count": 10,
+   "median_price": 14.0,
+   "median_days": 49,
+   "days_count": 10,
+   "p25_price": 12.29,
+   "p75_price": 18.39
+  },
+  {
+   "name": "Corning Ware",
+   "count": 9,
+   "median_price": 16.99,
+   "median_days": 5,
+   "days_count": 7
+  },
+  {
+   "name": "GE",
+   "count": 9,
+   "median_price": 15.49,
+   "median_days": 27,
+   "days_count": 7
+  },
+  {
+   "name": "Mossimo",
+   "count": 9,
+   "median_price": 13.5,
+   "median_days": 197,
+   "days_count": 8
+  },
+  {
+   "name": "Nine West",
+   "count": 9,
+   "median_price": 19.54,
+   "median_days": 46,
+   "days_count": 9
+  },
+  {
+   "name": "SkyBox",
+   "count": 9,
+   "median_price": 10.0,
+   "median_days": 44,
+   "days_count": 9
+  },
+  {
+   "name": "Stafford",
+   "count": 9,
+   "median_price": 19.99,
+   "median_days": 77,
+   "days_count": 9
+  },
+  {
+   "name": "Ty",
+   "count": 9,
+   "median_price": 19.76,
+   "median_days": 15,
+   "days_count": 9
+  },
+  {
+   "name": "Aéropostale",
+   "count": 8,
+   "median_price": 13.0,
+   "median_days": 322,
+   "days_count": 7
+  },
+  {
+   "name": "Bachmann",
+   "count": 8,
+   "median_price": 9.5,
+   "median_days": 40,
+   "days_count": 8
+  },
+  {
+   "name": "Craftsman",
+   "count": 8,
+   "median_price": 12.5,
+   "median_days": 38,
+   "days_count": 8
+  },
+  {
+   "name": "H&M",
+   "count": 8,
+   "median_price": 18.02,
+   "median_days": 42,
+   "days_count": 7
+  },
+  {
+   "name": "New Era",
+   "count": 8,
+   "median_price": 17.18,
+   "median_days": 29,
+   "days_count": 8
+  },
+  {
+   "name": "SYLVANIA",
+   "count": 8,
+   "median_price": 17.24,
+   "median_days": null,
+   "days_count": 3
+  },
+  {
+   "name": "Anchor Hocking",
+   "count": 7,
+   "median_price": 15.0,
+   "median_days": null,
+   "days_count": 3
+  },
+  {
+   "name": "Calvin Klein",
+   "count": 7,
+   "median_price": 18.0,
+   "median_days": 37,
+   "days_count": 7
+  },
+  {
+   "name": "Champion",
+   "count": 7,
+   "median_price": 11.49,
+   "median_days": 8,
+   "days_count": 6
+  },
+  {
+   "name": "DOCKERS",
+   "count": 7,
+   "median_price": 19.99,
+   "median_days": 130,
+   "days_count": 7
+  },
+  {
+   "name": "Evan Picone",
+   "count": 7,
+   "median_price": 22.99,
+   "median_days": 128,
+   "days_count": 7
+  },
+  {
+   "name": "Haband",
+   "count": 7,
+   "median_price": 15.99,
+   "median_days": 91,
+   "days_count": 7
+  },
+  {
+   "name": "Hasbro",
+   "count": 7,
+   "median_price": 17.0,
+   "median_days": 62,
+   "days_count": 7
+  },
+  {
+   "name": "IZOD",
+   "count": 7,
+   "median_price": 15.0,
+   "median_days": 55,
+   "days_count": 7
+  },
+  {
+   "name": "Jazwares",
+   "count": 7,
+   "median_price": 15.99,
+   "median_days": 21,
+   "days_count": 7
+  },
+  {
+   "name": "Jones New York",
+   "count": 7,
+   "median_price": 20.43,
+   "median_days": 383,
+   "days_count": 7
+  },
+  {
+   "name": "Max Studio",
+   "count": 7,
+   "median_price": 15.0,
+   "median_days": 51,
+   "days_count": 6
+  },
+  {
+   "name": "Nintendo",
+   "count": 7,
+   "median_price": 10.99,
+   "median_days": 63,
+   "days_count": 6
+  },
+  {
+   "name": "Sonoma",
+   "count": 7,
+   "median_price": 11.25,
+   "median_days": 95,
+   "days_count": 7
+  },
+  {
+   "name": "A New Day",
+   "count": 6,
+   "median_price": 18.99,
+   "median_days": 13,
+   "days_count": 5
+  },
+  {
+   "name": "AT&T",
+   "count": 6,
+   "median_price": 20.92,
+   "median_days": 17,
+   "days_count": 5
+  },
+  {
+   "name": "Boyds",
+   "count": 6,
+   "median_price": 16.49,
+   "median_days": 141,
+   "days_count": 6
+  },
+  {
+   "name": "Cat & Jack",
+   "count": 6,
+   "median_price": 10.0,
+   "median_days": 56,
+   "days_count": 6
+  },
+  {
+   "name": "Celestial Seasonings",
+   "count": 6,
+   "median_price": 14.84,
+   "median_days": null,
+   "days_count": 3
+  },
+  {
+   "name": "Coleman",
+   "count": 6,
+   "median_price": 18.25,
+   "median_days": null,
+   "days_count": 4
+  },
+  {
+   "name": "Constantly Varied Gear",
+   "count": 6,
+   "median_price": 15.62,
+   "median_days": 28,
+   "days_count": 5
+  },
+  {
+   "name": "Express",
+   "count": 6,
+   "median_price": 16.49,
+   "median_days": 55,
+   "days_count": 6
+  },
+  {
+   "name": "FOREVER 21",
+   "count": 6,
+   "median_price": 14.93,
+   "median_days": 144,
+   "days_count": 6
+  },
+  {
+   "name": "Hollister",
+   "count": 6,
+   "median_price": 11.5,
+   "median_days": 12,
+   "days_count": 6
+  },
+  {
+   "name": "Microsoft",
+   "count": 6,
+   "median_price": 24.31,
+   "median_days": 22,
+   "days_count": 6
+  },
+  {
+   "name": "Mudd",
+   "count": 6,
+   "median_price": 17.48,
+   "median_days": 46,
+   "days_count": 6
+  },
+  {
+   "name": "Playtex",
+   "count": 6,
+   "median_price": 13.87,
+   "median_days": 244,
+   "days_count": 6
+  },
+  {
+   "name": "Polo Ralph Lauren",
+   "count": 6,
+   "median_price": 18.49,
+   "median_days": 14,
+   "days_count": 6
+  },
+  {
+   "name": "Reebok",
+   "count": 6,
+   "median_price": 17.84,
+   "median_days": 94,
+   "days_count": 6
+  },
+  {
+   "name": "Roundtree & Yorke",
+   "count": 6,
+   "median_price": 19.89,
+   "median_days": 199,
+   "days_count": 5
+  },
+  {
+   "name": "The Children's Place",
+   "count": 6,
+   "median_price": 12.74,
+   "median_days": 96,
+   "days_count": 6
+  },
+  {
+   "name": "Van Heusen",
+   "count": 6,
+   "median_price": 13.54,
+   "median_days": 170,
+   "days_count": 6
+  },
+  {
+   "name": "Alfani",
+   "count": 5,
+   "median_price": 17.99,
+   "median_days": 187,
+   "days_count": 5
+  },
+  {
+   "name": "Ann Taylor",
+   "count": 5,
+   "median_price": 15.99,
+   "median_days": 23,
+   "days_count": 5
+  },
+  {
+   "name": "Apt. 9",
+   "count": 5,
+   "median_price": 17.0,
+   "median_days": 275,
+   "days_count": 5
+  },
+  {
+   "name": "David Taylor",
+   "count": 5,
+   "median_price": 21.31,
+   "median_days": 21,
+   "days_count": 5
+  },
+  {
+   "name": "Dressbarn",
+   "count": 5,
+   "median_price": 15.0,
+   "median_days": 215,
+   "days_count": 5
+  },
+  {
+   "name": "Fisher-Price",
+   "count": 5,
+   "median_price": 9.5,
+   "median_days": 71,
+   "days_count": 5
+  },
+  {
+   "name": "George",
+   "count": 5,
+   "median_price": 17.54,
+   "median_days": 11,
+   "days_count": 5
+  },
+  {
+   "name": "Greenlight",
+   "count": 5,
+   "median_price": 11.99,
+   "median_days": 41,
+   "days_count": 5
+  },
+  {
+   "name": "Hull",
+   "count": 5,
+   "median_price": 15.29,
+   "median_days": null,
+   "days_count": 2
+  },
+  {
+   "name": "INC International Concepts",
+   "count": 5,
+   "median_price": 18.99,
+   "median_days": null,
+   "days_count": 4
+  },
+  {
+   "name": "Jessica London",
+   "count": 5,
+   "median_price": 15.0,
+   "median_days": 177,
+   "days_count": 5
+  },
+  {
+   "name": "Karen Scott",
+   "count": 5,
+   "median_price": 22.0,
+   "median_days": 25,
+   "days_count": 5
+  },
+  {
+   "name": "PUMA",
+   "count": 5,
+   "median_price": 31.0,
+   "median_days": 183,
+   "days_count": 5
+  },
+  {
+   "name": "Precious Moments",
+   "count": 5,
+   "median_price": 22.0,
+   "median_days": null,
+   "days_count": 4
+  },
+  {
+   "name": "Rawlings",
+   "count": 5,
+   "median_price": 20.0,
+   "median_days": null,
+   "days_count": 4
+  },
+  {
+   "name": "Route 66",
+   "count": 5,
+   "median_price": 15.0,
+   "median_days": 368,
+   "days_count": 5
+  },
+  {
+   "name": "Tek Gear",
+   "count": 5,
+   "median_price": 8.0,
+   "median_days": 99,
+   "days_count": 5
+  },
+  {
+   "name": "Unmarked",
+   "count": 5,
+   "median_price": 19.54,
+   "median_days": 31,
+   "days_count": 5
+  },
+  {
+   "name": "Worthington Industries",
+   "count": 5,
+   "median_price": 18.0,
+   "median_days": 72,
+   "days_count": 5
+  }
+ ],
+ "conditions": [
+  {
+   "name": "Pre-owned",
+   "count": 2712,
+   "median_price": 16.99,
+   "median_days": 57,
+   "days_count": 2613,
+   "p25_price": 13.49,
+   "p75_price": 21.99
+  },
+  {
+   "name": "New with tags",
+   "count": 590,
+   "median_price": 16.99,
+   "median_days": 41,
+   "days_count": 535,
+   "p25_price": 12.99,
+   "p75_price": 24.36
+  },
+  {
+   "name": "New without tags",
+   "count": 68,
+   "median_price": 13.0,
+   "median_days": 38,
+   "days_count": 65,
+   "p25_price": 10.75,
+   "p75_price": 18.62
+  },
+  {
+   "name": "New with imperfections",
+   "count": 20,
+   "median_price": 15.24,
+   "median_days": 26,
+   "days_count": 20,
+   "p25_price": 13.44,
+   "p75_price": 17.74
+  }
+ ],
+ "highlights": {
+  "top_price": [
+   {
+    "name": "Men's Shoes › Athletic Shoes",
+    "count": 14,
+    "median_price": 40.0,
+    "median_days": 12,
+    "days_count": 14,
+    "p25_price": 31.05,
+    "p75_price": 45.0
+   },
+   {
+    "name": "Pinbacks, Bobbles, Lunchboxes › Bobbleheads, Nodders",
+    "count": 22,
+    "median_price": 31.0,
+    "median_days": 28,
+    "days_count": 21,
+    "p25_price": 19.25,
+    "p75_price": 81.25
+   },
+   {
+    "name": "Men's Clothing › Coats, Jackets & Vests",
+    "count": 29,
+    "median_price": 28.0,
+    "median_days": 32,
+    "days_count": 27,
+    "p25_price": 19.56,
+    "p75_price": 32.99
+   },
+   {
+    "name": "Men's Clothing › Suits & Suit Separates",
+    "count": 25,
+    "median_price": 26.55,
+    "median_days": 68,
+    "days_count": 24,
+    "p25_price": 22.0,
+    "p75_price": 32.99
+   },
+   {
+    "name": "Women's Shoes › Athletic Shoes",
+    "count": 27,
+    "median_price": 26.0,
+    "median_days": 54,
+    "days_count": 25,
+    "p25_price": 19.77,
+    "p75_price": 33.99
+   },
+   {
+    "name": "Women's Clothing › Suits & Suit Separates",
+    "count": 35,
+    "median_price": 23.19,
+    "median_days": 80,
+    "days_count": 35,
+    "p25_price": 19.34,
+    "p75_price": 29.74
+   },
+   {
+    "name": "Women's Shoes › Boots",
+    "count": 34,
+    "median_price": 22.74,
+    "median_days": 90,
+    "days_count": 33,
+    "p25_price": 17.95,
+    "p75_price": 26.74
+   },
+   {
+    "name": "Women's Bags & Handbags",
+    "count": 38,
+    "median_price": 22.7,
+    "median_days": 39,
+    "days_count": 35,
+    "p25_price": 14.32,
+    "p75_price": 34.5
+   }
+  ],
+  "fastest": [
+   {
+    "name": "Men's Shoes › Athletic Shoes",
+    "count": 14,
+    "median_price": 40.0,
+    "median_days": 12,
+    "days_count": 14,
+    "p25_price": 31.05,
+    "p75_price": 45.0
+   },
+   {
+    "name": "Women's Shoes › Sandals",
+    "count": 10,
+    "median_price": 16.15,
+    "median_days": 15,
+    "days_count": 10,
+    "p25_price": 14.0,
+    "p75_price": 19.49
+   },
+   {
+    "name": "Vintage & Antique Toys › Other Vintage & Antique Toys",
+    "count": 13,
+    "median_price": 13.75,
+    "median_days": 19,
+    "days_count": 13,
+    "p25_price": 9.0,
+    "p75_price": 17.49
+   },
+   {
+    "name": "Sewing & Fabric › Fabric",
+    "count": 15,
+    "median_price": 13.99,
+    "median_days": 20,
+    "days_count": 15,
+    "p25_price": 12.41,
+    "p75_price": 14.89
+   },
+   {
+    "name": "Action Figures & Accessories › Action Figures",
+    "count": 33,
+    "median_price": 18.95,
+    "median_days": 21,
+    "days_count": 31,
+    "p25_price": 13.99,
+    "p75_price": 23.79
+   },
+   {
+    "name": "Team Sports › Baseball & Softball",
+    "count": 11,
+    "median_price": 20.0,
+    "median_days": 23,
+    "days_count": 9,
+    "p25_price": 19.77,
+    "p75_price": 25.49
+   },
+   {
+    "name": "Wholesale Lots › Model Railroads & Trains",
+    "count": 15,
+    "median_price": 11.75,
+    "median_days": 24,
+    "days_count": 14,
+    "p25_price": 9.3,
+    "p75_price": 16.74
+   },
+   {
+    "name": "Women's Accessories › Wallets",
+    "count": 15,
+    "median_price": 20.0,
+    "median_days": 24,
+    "days_count": 15,
+    "p25_price": 15.5,
+    "p75_price": 36.74
+   }
+  ],
+  "top_brands": [
+   {
+    "name": "Old Navy",
+    "count": 61,
+    "median_price": 15.0,
+    "median_days": 36,
+    "days_count": 58,
+    "p25_price": 13.0,
+    "p75_price": 18.69
+   },
+   {
+    "name": "Alfred Dunner",
+    "count": 51,
+    "median_price": 17.0,
+    "median_days": 179,
+    "days_count": 51,
+    "p25_price": 14.99,
+    "p75_price": 19.49
+   },
+   {
+    "name": "Disney",
+    "count": 40,
+    "median_price": 16.99,
+    "median_days": 33,
+    "days_count": 34,
+    "p25_price": 13.44,
+    "p75_price": 25.25
+   },
+   {
+    "name": "Maurices",
+    "count": 37,
+    "median_price": 13.99,
+    "median_days": 50,
+    "days_count": 37,
+    "p25_price": 12.0,
+    "p75_price": 17.0
+   },
+   {
+    "name": "American Eagle Outfitters",
+    "count": 35,
+    "median_price": 16.99,
+    "median_days": 28,
+    "days_count": 34,
+    "p25_price": 13.0,
+    "p75_price": 20.27
+   },
+   {
+    "name": "Funko",
+    "count": 32,
+    "median_price": 22.49,
+    "median_days": 22,
+    "days_count": 31,
+    "p25_price": 17.55,
+    "p75_price": 35.99
+   },
+   {
+    "name": "Gloria Vanderbilt",
+    "count": 30,
+    "median_price": 16.89,
+    "median_days": 92,
+    "days_count": 29,
+    "p25_price": 14.9,
+    "p75_price": 19.41
+   },
+   {
+    "name": "St. John's Bay",
+    "count": 30,
+    "median_price": 17.2,
+    "median_days": 123,
+    "days_count": 30,
+    "p25_price": 14.2,
+    "p75_price": 19.07
+   }
+  ]
+ }
+}
