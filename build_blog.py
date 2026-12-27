@@ -87,7 +87,12 @@ FOOTER = """<footer>
       <a href="/">Home</a>
       <a href="/blog">Blog</a>
       <a href="/shop">Shop</a>
-      <a href="mailto:support@movingmountains.community">Contact</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <a href="/returns">Returns</a>
+      <a href="/shipping">Shipping</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
     </div>
   </div>
   <div class="foot-fine">&copy; 2026 Moving Mountains Community &middot; Fighting debt. Building the business. Leveling up together.</div>
