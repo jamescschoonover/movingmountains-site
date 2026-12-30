@@ -18,6 +18,17 @@
 <link rel="icon" type="image/png" href="/assets/round-logo.png">
 <link rel="apple-touch-icon" href="/assets/round-logo.png">
 <meta name="google-site-verification" content="iovavRLhVaVPgUiXs2LbdFVFnFRIKPBeN8IQNG7J-Og" />
+<style>
+.cform label{display:block; font-weight:800; margin:14px 0 5px}
+.cform .opt,.cform .small{font-weight:400; color:var(--ink-soft); font-size:.92rem}
+.cform input,.cform select,.cform textarea{width:100%; box-sizing:border-box; font:inherit; font-size:1rem; color:var(--ink); background:#fff; border:2px solid var(--paper-3); border-radius:12px; padding:12px 14px}
+.cform input:focus,.cform select:focus,.cform textarea:focus{outline:3px solid var(--sun-soft); border-color:var(--evergreen)}
+.cform button{margin:18px 0 6px; min-height:48px; padding:12px 26px; font:inherit; font-weight:800; color:#fff; background:var(--evergreen); border:0; border-radius:999px; cursor:pointer}
+.cform button:disabled{opacity:.6; cursor:default}
+.cform .say{min-height:1.4em; margin:8px 0; font-weight:700}
+.cform .say.bad{color:#a33d1e}
+.cform .hp{position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden}
+</style>
 </head>
 <body>
 <div class="grain"></div>
@@ -59,17 +70,43 @@
   <div class="ph-inner">
     <div class="ph-eyebrow reveal">Who we are</div>
     <h1 class="ph-title reveal d1">Contact Us</h1>
-    <div class="ph-handle reveal d2">Last updated December 26, 2026</div>
+    <div class="ph-handle reveal d2">Last updated December 30, 2026</div>
   </div>
   <div class="torn"><svg viewBox="0 0 1440 46" preserveAspectRatio="none"><path fill="#f7f3ea" d="M0,46 L0,20 C70,8 130,30 210,18 C300,5 360,28 450,16 C540,6 610,30 700,20 C800,9 860,30 950,18 C1050,6 1110,28 1200,17 C1290,7 1360,26 1440,16 L1440,46 Z"/></svg></div>
 </header>
 
 <main>
   <article class="article">
-    <p>You are contacting <strong>Moving Mountains Community</strong>, the seller of every item in our <a href="/shop">shop</a>.</p>
+    <p>You are contacting <strong>Moving Mountains Community</strong>, the seller of every item in our <a href="/shop">shop</a>. We are James and Kalli, a family resale business in <strong>Hornell, New York</strong>.</p>
 
     <h2>Email</h2>
     <p><!--email_off--><a href="mailto:support@movingmountains.community">support@movingmountains.community</a><!--/email_off--></p>
+
+    <section id="contactFormBox" hidden>
+    <h2 id="write">Send us a message</h2>
+    <form id="contactForm" class="cform" novalidate>
+      <label for="cfName">Your name <span class="opt">(optional)</span></label>
+      <input id="cfName" name="name" type="text" maxlength="80" autocomplete="name">
+      <label for="cfEmail">Your email</label>
+      <input id="cfEmail" name="email" type="email" maxlength="200" autocomplete="email" required>
+      <label for="cfTopic">What is it about?</label>
+      <select id="cfTopic" name="topic">
+        <option value="item">An item for sale</option>
+        <option value="order">An order</option>
+        <option value="return">A return</option>
+        <option value="other">Something else</option>
+      </select>
+      <label for="cfText">Your message</label>
+      <textarea id="cfText" name="message" rows="6" maxlength="4000" required></textarea>
+      <div class="hp" aria-hidden="true"><label for="cfWeb">Leave this empty</label><input id="cfWeb" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+      <button type="submit" id="cfSend">Send message</button>
+      <p id="cfSay" class="say" role="status" aria-live="polite"></p>
+      <p class="small">We use your name and email only to answer you. See our <a href="/privacy">privacy policy</a>.</p>
+    </form>
+    </section>
+
+    <h2>Find us online</h2>
+    <p>These are our own shops: <a href="https://www.ebay.com/str/movingmountainscommunity" target="_blank" rel="noopener">eBay</a>, <a href="https://poshmark.com/closet/movgmtnscomm" target="_blank" rel="noopener">Poshmark</a>, <a href="https://www.mercari.com/u/379363271/" target="_blank" rel="noopener">Mercari</a>, <a href="https://www.depop.com/movgmtnscomm/" target="_blank" rel="noopener">Depop</a> and <a href="https://www.vinted.com/member/255545827" target="_blank" rel="noopener">Vinted</a>. You can message us on any of them.</p>
 
     <h2>About an order you placed</h2>
     <p>Message us through the marketplace you bought from (eBay, Poshmark, Mercari, Depop, Vinted, Whatnot or Facebook). Your order, payment and tracking are there, so that is the quickest way to get help. If you cannot reach us there, email us with the item name and the marketplace.</p>
@@ -90,7 +127,7 @@
 </main>
 <footer>
   <div class="foot-in">
-    <a class="foot-brand" href="/"><img src="/assets/round-logo.png" alt="Moving Mountains crest"><b>Moving Mountains</b></a>
+    <a class="foot-brand" href="/"><img src="/assets/round-logo.png" alt="Moving Mountains crest"><b>Moving Mountains Community</b></a>
     <div class="foot-links">
       <a href="/">Home</a>
       <a href="/blog">Blog</a>
@@ -103,8 +140,30 @@
       <a href="/terms">Terms</a>
     </div>
   </div>
-  <div class="foot-fine">&copy; 2026 Moving Mountains Community &middot; Fighting debt. Building the business. Leveling up together.</div>
+  <div class="foot-fine">&copy; 2026 Moving Mountains Community &middot; Hornell, New York &middot; Fighting debt. Building the business. Leveling up together.</div>
 </footer>
 <script src="/assets/theme.js" defer></script>
+<script>
+/* The form shows only after our server says it can take a message (bq_1798654439889_b3e2), so a visitor never fills in a dead form.
+   The email address above it is always there. */
+(function(){
+  var API='https://api.movingmountains.community/contact/public', box=document.getElementById('contactFormBox');
+  var f=document.getElementById('contactForm'), say=document.getElementById('cfSay'), btn=document.getElementById('cfSend');
+  function tell(t,bad){ say.textContent=t; say.className='say'+(bad?' bad':''); }
+  fetch(API+'/ready',{cache:'no-store'}).then(function(r){return r.ok?r.json():{};}).then(function(d){ if(d.ready===true) box.hidden=false; }).catch(function(){});
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d={name:f.name.value,email:f.email.value.trim(),topic:f.topic.value,message:f.message.value.trim(),website:f.website.value};
+    if(!f.email.checkValidity()||!d.email){ tell('Please check your email address, so we can answer you.',true); f.email.focus(); return; }
+    if(d.message.length<5){ tell('Please write a short message.',true); f.message.focus(); return; }
+    btn.disabled=true; tell('Sending...');
+    fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+      .then(function(r){return r.json().then(function(j){return {ok:r.ok&&j.ok===true,m:j.message};});})
+      .then(function(r){ if(r.ok){ f.reset(); tell(r.m); } else { tell(r.m||'That did not work. Please email support@movingmountains.community.',true); } })
+      .catch(function(){ tell('That did not work. Please email support@movingmountains.community.',true); })
+      .then(function(){ btn.disabled=false; });
+  });
+})();
+</script>
 </body>
 </html>

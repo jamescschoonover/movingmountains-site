@@ -82,7 +82,7 @@ NAV = """<nav id="nav">
 
 FOOTER = """<footer>
   <div class="foot-in">
-    <a class="foot-brand" href="/"><img src="/assets/round-logo.png" alt="Moving Mountains crest"><b>Moving Mountains</b></a>
+    <a class="foot-brand" href="/"><img src="/assets/round-logo.png" alt="Moving Mountains crest"><b>Moving Mountains Community</b></a>
     <div class="foot-links">
       <a href="/">Home</a>
       <a href="/blog">Blog</a>
@@ -95,7 +95,7 @@ FOOTER = """<footer>
       <a href="/terms">Terms</a>
     </div>
   </div>
-  <div class="foot-fine">&copy; 2026 Moving Mountains Community &middot; Fighting debt. Building the business. Leveling up together.</div>
+  <div class="foot-fine">&copy; 2026 Moving Mountains Community &middot; Hornell, New York &middot; Fighting debt. Building the business. Leveling up together.</div>
 </footer>"""
 
 
